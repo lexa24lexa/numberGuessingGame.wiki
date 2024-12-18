@@ -1,3 +1,9 @@
-Welcome to the numberGuessingGame wiki!
+# Welcome to the numberGuessingGame wiki!
 
 This is the place where we will document the whole process so its ready for the README.md file.
+
+## Table of Content 
+
+[Meet the team]()
+
+[Branches]()
