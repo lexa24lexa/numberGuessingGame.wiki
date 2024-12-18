@@ -6,4 +6,4 @@ This is the place where we will document the whole process so its ready for the 
 
 [Meet the team](https://github.com/lexa24lexa/numberGuessingGame/wiki/1.-Meet-the-team)
 
-[Branches]()
+[Branches](https://github.com/lexa24lexa/numberGuessingGame/wiki/2.-Branches)
