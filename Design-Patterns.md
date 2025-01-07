@@ -1,5 +1,3 @@
-# Design Patterns
-
 ## Console-Based Number Guessing Game
 
 ### Creational Patterns
