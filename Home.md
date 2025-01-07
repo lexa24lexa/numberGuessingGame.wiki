@@ -1,9 +1,10 @@
 # Welcome to the numberGuessingGame wiki!
 
-This is the place where we will document the whole process so its ready for the README.md file.
+## Project Overview
 
-## Table of Content 
+The **Console-Based Number Guessing Game** is a text-based game where users try to guess a randomly generated number. It features multiple difficulty levels (**Easy**, **Medium**, **Hard**) and dynamic hint strategies to enhance gameplay. The design utilizes various software design patterns to ensure modularity and flexibility.
 
-[Meet the team](https://github.com/lexa24lexa/numberGuessingGame/wiki/1.-Meet-the-team)
+## Team Members
 
-[Branches](https://github.com/lexa24lexa/numberGuessingGame/wiki/2.-Branches)
+- **Alexandra Smirnova** - [smir0002@hz.nl](mailto:smir0002@hz.nl)
+- **Polly Vladimirova** - [vlad0004@hz.nl](mailto:vlad0004@hz.nl)
