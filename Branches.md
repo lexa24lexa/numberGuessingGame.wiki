@@ -7,7 +7,7 @@
 
 ### Usage:
 - All releases are merged into `main`.
-- **No direct commits are allowed**; changes should come from the `testing/`, `doc/` or `hotfix/` branches.
+- **No direct commits are allowed**; changes should come from the `doc/` or `hotfix/` branches.
 - Requires approval from at least **1 member** before merging into.
 
 ---
