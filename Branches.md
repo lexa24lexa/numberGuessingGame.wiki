@@ -38,18 +38,6 @@
 
 ---
 
-## Test Branch: `test`
-
-### Purpose:
-- Serves as the staging area for testing changes before release.
-- Testing implementation should be implemented in this branch, if needed.
-
-### Usage:
-- Integrates completed features from `development` for testing.
-- Merge into `main/` based on testing results.
-
----
-
 ## Hotfix Branch: `hotfix/<name>`
 
 ### Purpose:
@@ -82,19 +70,15 @@
 
 ## Workflow Summary
 
-1. **Feature Development:**
+1. **Feature/Development:**
    - Create a `feature/` branch from `development` for new tasks.
    - Merge back into `development` upon completion and review.
 
-2. **Testing:**
-   - Use the `test/` branch to stage and validate changes.
-   - Merge into `main`.
-
-3. **Hotfixes:**
+2. **Hotfixes:**
    - Create a `hotfix/` branch from `main` for critical production issues.
    - Merge back into both `main` and `development`.
 
-4. **Documentation:**
+3. **Documentation:**
    - Create a `doc/` branch from `main` for documentation update.
    - Merge back into `main`.
 ---
